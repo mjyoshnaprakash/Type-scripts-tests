@@ -11,3 +11,4 @@ test("Application", async ({ page }) => {
     const titles = await page.locator(".card-body b").allTextContents();
     console.log(titles);
 });
+//tets
